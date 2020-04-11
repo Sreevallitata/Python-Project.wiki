@@ -46,6 +46,8 @@ In class stdOutListener we are dumping the tweets extracted into JSON object for
  
 **Output:**
 
+![](https://github.com/Sreevallitata/Python-Project/blob/master/Output.jpeg)
+
 **Code:**  https://github.com/Sreevallitata/Python-Project
 
 **Video:**
