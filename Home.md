@@ -36,7 +36,7 @@ Sreevalli:
 
 ## Implementation:
 
-**Python code:  **
+**Python code:**
 
 We have imported json and library. TwitterStreamer() is the main class in which authentication, data streaming, and filtering of data is done.
 ![](https://github.com/Sreevallitata/Python-Project/blob/master/Code%201.jpeg)
