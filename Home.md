@@ -15,7 +15,7 @@ The objective of the increment is to extract data from Twitter API by downloadin
 
 We are using # tags uniquely separated by three set of keywords + hashtags like #stockmarket #bitcoin #money #trading #forextrader #investment #wallstreet #stocks #entrepreneur #forex #trader #investor #investing #cryptocurrency #invest #business #daytrader #binaryoptions #forexsignals #profit #success #finance #wealth #makemoneyonline #forexlifestyle #forextrading #motivation #millionaire #entrepreneurship #daytrading, to extract the data from twitter. We have extracted around XX tweets.
 
-Also, we have 
+Also, we have done preprocessing of data which is filtering of data if not there is a higher chance that you are working with noisy and inconsistent data.
 
 ## Responsibilities:
 
@@ -51,4 +51,4 @@ In class stdOutListener we are dumping the tweets extracted into JSON object for
 **Code:**  https://github.com/Sreevallitata/Python-Project
 
 **Video:**
-
+https://drive.google.com/open?id=1pn79opwrqjF9sxOQsrOw5MYKz2E8cIDY
