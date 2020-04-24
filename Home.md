@@ -13,7 +13,7 @@ The objective of the project is to use various techniques of machine learning wh
 
 The objective of the increment is to extract data from Twitter API by downloading tweets in JSON. The result you receive from the Twitter API is in a JSON format and has quite an amount of information attached. We are using Tweepy library as it is more efficient compared to others. Also, we have streamed the data and filtered it using stream. Filter.
 
-We are using # tags uniquely separated by three set of keywords + hashtags like #stockmarket #bitcoin #money #trading #forextrader #investment #wallstreet #stocks #entrepreneur #forex #trader #investor #investing #cryptocurrency #invest #business #daytrader #binaryoptions #forexsignals #profit #success #finance #wealth #makemoneyonline #forexlifestyle #forextrading #motivation #millionaire #entrepreneurship #daytrading, to extract the data from twitter. We have extracted around XX tweets.
+We are using # tags uniquely separated by three set of keywords + hashtags like #stockmarket #bitcoin #money #trading #forextrader #investment #wallstreet #stocks #entrepreneur #forex #trader #investor #investing #cryptocurrency #invest #business #daytrader #binaryoptions #forexsignals #profit #success #finance #wealth #makemoneyonline #forexlifestyle #forextrading #motivation #millionaire #entrepreneurship #daytrading, to extract the data from twitter. We have extracted around 20,000 tweets.
 
 Also, we have done preprocessing of data which is filtering of data if not there is a higher chance that you are working with noisy and inconsistent data.
 
