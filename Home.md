@@ -22,9 +22,11 @@ Also, we have done preprocessing of data which is filtering of data if not there
 Zeal Patel: 
 •	Searching for tags of stock market and try different hashtags to collect tweets in python. 
 •	Using Tweepy library and Twitter API.
+
 Sahaja: 
 •	Processing data for raw JSON to future usable format. 
 •	Understand different parameter of data.
+
 Sreevalli: 
 •	Learning about JSON tweet format, possible data transforming, deciding which attribute can be used where.
 
